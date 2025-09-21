@@ -1,0 +1,71 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¶ÃVision V5.14.0.0
+Copyright (C) 2015 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: K K, K, LIC=KRMW3-AAHBE-NNDAF-618XL-M33TZ-CYMWI
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Standard  Version: 5.14.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.05 update 1 (build 106)
+Assembler:       Armasm.exe V5.05 update 1 (build 106)
+Linker/Locator:  ArmLink.exe V5.05 update 1 (build 106)
+Library Manager: ArmAr.exe V5.05 update 1 (build 106)
+Hex Converter:   FromElf.exe V5.05 update 1 (build 106)
+CPU DLL:         SARMCM3.DLL V5.14.0.0
+Dialog DLL:      DCM.DLL V1.13.1.0
+Target DLL:      Segger\JL2CM3.dll V2.99.13.0
+Dialog DLL:      TCM.DLL V1.14.4.0
+ 
+<h2>Project:</h2>
+F:\user\desktop\±œ“µ…Ëº∆\÷«ƒ‹º“æ”\first\÷«ƒ‹º“æ”º‡≤‚≤‚ ‘\USER\FreeRTOS.uvprojx
+Project File Date:  04/09/2025
+
+<h2>Output:</h2>
+Build target 'FreeRTOS'
+compiling main.c...
+main.c(380): warning:  #177-D: variable "json_smoke" was declared but never referenced
+        cJSON *json, *json_params, *json_id, *json_tem, *json_method, *json_hum, *json_lux, *json_led,*json_door,*json_smoke;
+main.c(817): warning:  #177-D: variable "key" was declared but never referenced
+        uint8_t key;
+main.c(818): warning:  #177-D: variable "i" was declared but never referenced
+        uint16_t i=0;
+main.c(908): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+                                                OLED_ShowString(0,4,new_pass,16);
+main.c(917): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+                                                OLED_ShowString(0,4,pass_compare,16);
+main.c(870): warning:  #177-D: variable "data" was declared but never referenced
+        char data[64] = {0};
+main.c(11): warning:  #177-D: variable "app_task_keyboard_test_handle" was declared but never referenced
+  static TaskHandle_t app_task_keyboard_test_handle = NULL;                     //æÿ’Ûº¸≈Ã≤‚ ‘
+main.c(12): warning:  #177-D: variable "app_task_oled_test_handle" was declared but never referenced
+  static TaskHandle_t app_task_oled_test_handle = NULL;                 //oled≤‚ ‘
+main.c(13): warning:  #177-D: variable "app_task_w25q16_test_handle" was declared but never referenced
+  static TaskHandle_t app_task_w25q16_test_handle = NULL;                       //FLASH¥Ê¥¢≤‚ ‘
+main.c(607): warning:  #177-D: function "app_task_keyboard_test" was declared but never referenced
+  static void app_task_keyboard_test(void* pvParameters)//æÿ’Ûº¸≈Ã≤‚ ‘
+main.c(681): warning:  #177-D: function "app_task_oled_test" was declared but never referenced
+  static void app_task_oled_test(void* pvParameters)//oled≤‚ ‘“≥√Ê
+main.c(775): warning:  #177-D: function "app_task_w25q16_test" was declared but never referenced
+  static void app_task_w25q16_test(void* pvParameters)//FLASH¥Ê¥¢∂¡»°≤‚ ‘
+main.c(52): warning:  #550-D: variable "g_led" was set but never used
+  static int g_door,g_led,g_smoke;
+main.c(52): warning:  #177-D: variable "g_smoke" was declared but never referenced
+  static int g_door,g_led,g_smoke;
+main.c: 14 warnings, 0 errors
+linking...
+Program Size: Code=40722 RO-data=4186 RW-data=352 ZI-data=85032  
+FromELF: creating hex file...
+"..\OBJ\demo.axf" - 0 Error(s), 14 Warning(s).
+
+<h2>Collection of Component include folders:</h2>
+  F:\user\desktop\±œ“µ…Ëº∆\÷«ƒ‹º“æ”\first\÷«ƒ‹º“æ”º‡≤‚≤‚ ‘\USER\RTE
+  C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\1.0.8\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+</pre>
+</body>
+</html>
